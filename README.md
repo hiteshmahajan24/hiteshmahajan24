@@ -25,6 +25,14 @@ Currently, I’m strengthening my skills in Java and Spring Boot, with a strong 
 I’m a curious and persistent learner who believes good engineering comes from iteration. I build, break, fix, and refine until things make sense and feel right. 🚀<br><br><br>
 
 
+## Selected projects
+
+- [DHARMA](https://github.com/hiteshmahajan24/-Dharma) · Smart India Hackathon 2025 national finalist. I helped build a timed-entry and digital-ticket prototype with FastAPI and PostgreSQL.
+- [2D Adventure Engine](https://github.com/hiteshmahajan24/2DGame) · Java Swing game loop, tile rendering, and collision.
+- [Mount Hua AI](https://github.com/hiteshmahajan24/mount-hua-ai) · Local speech synthesis and speaker handling for audiobook playback.
+
+[Portfolio and CV](https://hitesh-mahajan-cv.hitesh-mahajan-cv.workers.dev/)
+
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61560698678666) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://hiteshmahajan_24hm?igsh=MW52dHNnd3ZxbDZ1bQ==) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/hitesh-mahajan-b315781b6) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mahajanhitesh.hm@gmail.com) 
 
